@@ -345,6 +345,25 @@ hr{
   border: 1px solid rgba(148,163,184,.12);
 }
 
+/* Below this width a row of cards is too narrow for its numbers, so let the cards wrap. */
+@media (min-width: 641px) and (max-width: 1240px){
+  [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .metric-card){
+    flex-wrap: wrap;
+  }
+
+  [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:has(.metric-card){
+    flex: 1 1 40%;
+    min-width: 40%;
+  }
+}
+
+@media (min-width: 1001px) and (max-width: 1240px){
+  [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]:nth-child(5)) > [data-testid="stColumn"]:has(.metric-card){
+    flex: 1 1 30%;
+    min-width: 30%;
+  }
+}
+
 @media (max-width: 900px){
   .hero-bullets{
     grid-template-columns: 1fr;
