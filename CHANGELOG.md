@@ -10,6 +10,7 @@
 
 - Keep the rounded tab style on current Streamlit versions, which no longer expose the old tab markup.
 - Keep round tick values on the second axis of the operating pressure and triage charts.
+- Wrap the metric cards on small screens so their numbers stay inside.
 
 ## 1.0.0 - 2026-05-03
 
