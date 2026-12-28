@@ -70,7 +70,7 @@ def line_operations(daily: pd.DataFrame) -> go.Figure:
     fig.update_layout(
         title="Daily operating pressure",
         yaxis=dict(title="rate", tickformat=".0%"),
-        yaxis2=dict(title="requests", overlaying="y", side="right", showgrid=False),
+        yaxis2=dict(title="requests", overlaying="y", side="right", showgrid=False, tickmode="auto"),
         barmode="overlay",
     )
     return _layout(fig, height=380)
@@ -181,7 +181,14 @@ def triage_curve(curve: pd.DataFrame, selected_threshold: float) -> go.Figure:
         title="Triage threshold simulator",
         xaxis_title="threshold",
         yaxis=dict(title="expected cost"),
-        yaxis2=dict(title="review share", tickformat=".0%", overlaying="y", side="right", showgrid=False),
+        yaxis2=dict(
+            title="review share",
+            tickformat=".0%",
+            overlaying="y",
+            side="right",
+            showgrid=False,
+            tickmode="auto",
+        ),
     )
     return _layout(fig, height=380)
 

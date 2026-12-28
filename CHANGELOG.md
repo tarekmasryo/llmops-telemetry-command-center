@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Security
+
+- Update Streamlit from 1.51.0 to 1.66.1 to pick up security fixes.
+
+### Fixed
+
+- Keep the rounded tab style on current Streamlit versions, which no longer expose the old tab markup.
+- Keep round tick values on the second axis of the operating pressure and triage charts.
+
 ## 1.0.0 - 2026-05-03
 
 Official GitHub release for **LLMOps Telemetry Command Center**.
