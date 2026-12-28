@@ -313,12 +313,12 @@ hr{
   border-radius: 7px;
 }
 
-.stTabs [data-baseweb="tab-list"]{
+.stTabs [role="tablist"]{
   gap: 8px;
   flex-wrap: wrap;
 }
 
-.stTabs [data-baseweb="tab"]{
+.stTabs [role="tab"]{
   border-radius: 999px;
   padding: 8px 16px;
   color: #cbd5e1;
@@ -326,7 +326,7 @@ hr{
   border: 1px solid rgba(148,163,184,.13);
 }
 
-.stTabs [aria-selected="true"]{
+.stTabs [role="tab"][aria-selected="true"]{
   background: linear-gradient(135deg, rgba(56,189,248,.24), rgba(167,139,250,.20));
   color: #f8fafc;
   border-color: rgba(56,189,248,.34);
@@ -366,7 +366,7 @@ def clean_html(fragment: str) -> str:
 def render_html(fragment: str) -> None:
     """Render trusted, escaped HTML fragments without Markdown indentation side effects.
 
-    The project pins Streamlit >=1.51, so st.html is available and avoids the
+    The project pins a Streamlit version with st.html, so it is available and avoids the
     Markdown parser path that can display indented HTML as raw text.
     """
     st.html(clean_html(fragment))
